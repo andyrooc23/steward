@@ -100,6 +100,8 @@ Use secure, HttpOnly session cookies and same-origin hosting as the initial auth
 
 ## Delivery milestones
 
+Progress update (2026-12-06): narrower Mac-local task and grocery-list slices are implemented ahead of milestone 1A, using FastAPI, SQLite, and a plain browser interface. They validate basic persistent use without Docker or external accounts. They do not meet milestone 1A's authentication and general list-management requirements or milestone 1B's phone/deployment requirements. See decision 002 and the README for current scope and startup instructions.
+
 Each milestone ends with a usable demonstration and a short review of what was actually useful. No calendar estimates until hardware and available development time are known.
 
 | Milestone | Deliverable | Acceptance check |
